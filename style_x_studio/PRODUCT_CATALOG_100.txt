@@ -1,0 +1,6 @@
+STYLE X STUDIO — 50 PRODUCT CATALOG
+
+The catalogue is limited to 50 products: 20 Men, 20 Women, and 10 Kids.
+Selected images: product_001–020 (Men), product_046–065 (Women), product_091–100 (Kids).
+For an existing database, import LIMIT_CATALOG_TO_50.sql in phpMyAdmin.
+For a fresh database, import database.sql and then seed_100_products.sql.

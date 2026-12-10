@@ -1,0 +1,7 @@
+*{box-sizing:border-box}body{margin:0;background:#080808;color:#f5f5f5;font-family:Arial,sans-serif}header{padding:18px 5%;border-bottom:1px solid #e11;background:#111;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}header a,.btn{color:white;text-decoration:none;background:#e11;padding:10px 14px;border:0;border-radius:4px;cursor:pointer}main{max-width:900px;margin:35px auto;padding:0 18px}.card{background:#151515;border:1px solid #333;border-radius:8px;padding:22px;margin:15px 0}label{display:block;margin:12px 0 6px}input{width:100%;padding:12px;background:#222;color:white;border:1px solid #555;border-radius:4px}button{margin-top:18px}.muted{color:#bbb}.error{color:#ff6666}.success{color:#7dff9b}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:10px;border-bottom:1px solid #444}a{color:#ff5656}/* STYLE X STUDIO responsive polish */
+.card{box-shadow:0 12px 32px rgba(0,0,0,.22)}
+.btn,header a{transition:transform .18s ease,background .18s ease,box-shadow .18s ease}
+.btn:hover,header a:hover{background:#ff2632;transform:translateY(-1px);box-shadow:0 5px 16px rgba(229,9,20,.22)}
+input:focus,textarea:focus,select:focus{outline:2px solid #e50914;outline-offset:1px}
+table{min-width:560px}th{color:#fff;background:#202020}td{color:#e7e7e7;vertical-align:top}
+@media(max-width:600px){main{margin:18px auto;padding:0 12px}.card{padding:16px}header{padding:14px 12px}header strong{width:100%}.item{gap:10px!important}.item .btn{font-size:12px;padding:8px 10px}}
